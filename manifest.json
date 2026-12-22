@@ -1,0 +1,11 @@
+{
+  "contentVersion": 4,
+  "url": "https://bilalkarakaya.github.io/jellybots-ota/bundle-4.zip",
+  "checksum": "6c064f26913d78c2bdc69f44092670926ac2a93110d97469057d574385c9159e",
+  "minBuild": 1,
+  "rollout": 100,
+  "enabled": true,
+  "size": 17982599,
+  "builtAt": "2026-12-22T21:47:43.151Z",
+  "signature": "BdxvHvaJ3AMXoVAg5KpMc+nonDlIVPlcZRabaM9NUsAqxN6vGRdCQX/PgYsfIvO22QwWdTsWFwg4Y8VNrswX8w=="
+}
