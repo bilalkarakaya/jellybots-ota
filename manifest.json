@@ -1,11 +1,11 @@
 {
-  "contentVersion": 10,
-  "url": "https://bilalkarakaya.github.io/jellybots-ota/bundle-10.zip",
-  "checksum": "65c9e92766acbe493f56b70675fbcb69b616443a8f4c3048cdaddbfab935e7e3",
+  "contentVersion": 11,
+  "url": "https://bilalkarakaya.github.io/jellybots-ota/bundle-11.zip",
+  "checksum": "f24abaf84b5d6b64113a10390911a5754bd4e38c977e3c0dfe00f90f002edee6",
   "minBuild": 1,
   "rollout": 100,
   "enabled": true,
-  "size": 16822405,
-  "builtAt": "2026-12-24T20:51:10.328Z",
-  "signature": "y/sGQDNynEG3wfX59kxMEGPfcYQ2QUPjTlhIe/Idkv8otbe5L1pzMrpKW8kz5fuz2rs6OEjwKSX/Wg+sQIX5GQ=="
+  "size": 16822324,
+  "builtAt": "2026-12-24T21:23:07.938Z",
+  "signature": "iS5ZssMdAtHOPfFQjb/uVdjTAw3zMOyg5jen6ycE+9agUyW3pk1DGF2PIkNw8hxjWIJBQoQKqhj3+v4r2iSl2Q=="
 }
